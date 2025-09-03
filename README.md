@@ -1,2 +1,2 @@
 # calculato-app
-A basic calculator built with HTML, CSS, and JavaScript. Supports addition, subtraction, multiplication, division, and clear functions.
+A simple calculator built with HTML, CSS, and JavaScript. Supports basic arithmetic operations like addition, subtraction, multiplication, division, decimal inputs, and clear/backspace functionality.
